@@ -1,10 +1,12 @@
 # itu-t-t
 
+Not affiliated with, endorsed by or certified by the ITU.
+
 Shared namespace for ITU-T Recommendations of series T (terminals for telematic services, still-image coding).
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
